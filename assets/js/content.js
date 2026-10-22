@@ -1,4 +1,4 @@
-﻿/* ==========================================================================
+/* ==========================================================================
    content.js — EVERY piece of text on the site lives here.
    Edit this file only; never touch main.js to change wording.
    Set  draft: false  once Sri Saye has approved the copy.
@@ -187,7 +187,7 @@ window.CONTENT = {
       year:  "2021",
       title: "CMA (Intermediate)",
       org:   "Institute of Cost Accountants of India",
-      note:  "Cleared the intermediate level."
+      note:  "Cleared Foundation and Inter Group 1 in 1st attempt"
     },
     {
       year:  "2026",

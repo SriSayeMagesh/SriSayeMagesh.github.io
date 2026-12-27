@@ -166,6 +166,13 @@ window.CONTENT = {
       description: "Developed an AI-driven energy supply-chain resilience platform for the ET Hackathon, focused on strengthening oil-import security through real-time tanker fleet intelligence, maritime corridor monitoring, and risk assessment. Built a decision-support solution to improve visibility into vessel movements, identify potential supply disruptions, and enable proactive responses to emerging logistical and geopolitical risks across critical energy corridors.",
       stack:    ["AI", "Supply Chain", "Risk Assessment", "Maritime Intelligence", "Geopolitical Analysis"],
       links:    [{ label: "Site", url: "https://deep-nav-smart.lovable.app/" }]
+    },
+    {
+      title:    "PocketUPI - Offline UPI Payments",
+      category: "Finance",
+      description: "PocketUPI lets people pay by UPI ID or QR code even when the internet is down. Money is locked in an offline pocket in advance, each payment is digitally signed and sent from phone to phone, and the bank settles it once the payer reconnects. It also has live IFSC and PIN code lookups, a merchant payment queue and a hash-linked payment history. Built with React and TypeScript. The bank, Bluetooth and verification parts are simulated.",
+      stack:    ["FinTech", "Offline Payments", "Digital Signatures", "UPI & Settlement", "React & TypeScript"],
+      links:    [{ label: "Site", url: "https://srisayemagesh.github.io/pocketupi/" }]
     }
   ],
 

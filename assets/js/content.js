@@ -77,8 +77,8 @@ window.CONTENT = {
     {
       period:   "Oct 2024 — Mar 2026",
       role:     "Audit Assistant",
-      org:      "M.R. Rajshekar & Co",
-      location: "Chennai, India",
+      org:      "M.R. Rajhshekar & Co",
+      location: "Hosur, Tamilnadu",
       points: [
         "Executed tax and statutory audit engagements at 100% accuracy, keeping regulatory compliance clean across the portfolio.",
         "Ran standalone account management and delivery for more than 40 annual audit clients, holding on-time completion through peak season.",
@@ -89,7 +89,7 @@ window.CONTENT = {
       period:   "Oct 2022 — Sep 2024",
       role:     "Customer Service & Operations Analyst",
       org:      "NatWest Digital Services India",
-      location: "Chennai, India",
+      location: "Chennai, Tamilnadu",
       points: [
         "Applied transaction monitoring frameworks to complex international flows, identifying and escalating high-risk anomalies across AML, global sanctions and fraud.",
         "Identified a critical payment cut-off risk in transaction filtering and proposed an automated visual alert system, cutting daily violations by 70% across 2,000–3,000 daily cut-off transactions.",
@@ -101,7 +101,7 @@ window.CONTENT = {
       period:   "Jul 2022 — Oct 2022",
       role:     "Tax Analyst",
       org:      "EY Global Delivery Services India",
-      location: "Chennai, India",
+      location: "Bangalore, Karnataka",
       points: [
         "Managed UK corporate tax assessment processes against HMRC regulations and internal quality standards.",
         "Resolved client tax enquiries inside stringent service-level timelines, lifting client satisfaction above benchmark."
@@ -182,7 +182,13 @@ window.CONTENT = {
       year:  "2026 — 2027",
       title: "MBA (PGPM)",
       org:   "Great Lakes Institute of Management, Chennai",
-      note:  "CGPA 3.37 · Member, Food Committee 2026"
+      note:  "CGPA 3.43 · Member, Food Committee 2026"
+    },
+    {
+      year:  "2027",
+      title: "MBA (Dual Degree)",
+      org:   "University of Bordeaux, France",
+      note:  ""
     },
     {
       year:  "2019 — 2022",

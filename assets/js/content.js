@@ -1,5 +1,5 @@
 /* ==========================================================================
-   content.js — EVERY piece of text on the site lives here.
+   content.js - EVERY piece of text on the site lives here.
    Edit this file only; never touch main.js to change wording.
    Set  draft: false  once Sri Saye has approved the copy.
    ========================================================================== */
@@ -27,9 +27,9 @@ window.CONTENT = {
   about: {
     portrait: "assets/img/portrait.jpg",
     paragraphs: [
-      "I work where compliance meets operations — finding the control that is failing, then fixing the process behind it.",
-      "At NatWest I held a zero processing-error rate across two years of transaction monitoring, and identified a payment cut-off risk running through 2,000–3,000 transactions a day. The automated alert system I proposed cut daily violations by 70%. At M.R. Rajshekar & Co I ran delivery for more than 40 annual audit clients and rebuilt the workflow behind them, cutting process cycle time by 83%.",
-      "I am now in the 2026–27 MBA batch at Great Lakes Institute of Management, Chennai, applying that same structure to strategy problems — market entry, channel economics and capital allocation — through live case competitions.",
+      "I work where compliance meets operations - finding the control that is failing, then fixing the process behind it.",
+      "At NatWest I held a zero processing-error rate across two years of transaction monitoring, and identified a payment cut-off risk running through 2,000-3,000 transactions a day. The automated alert system I proposed cut daily violations by 70%. At M.R. Rajhshekar & Co I ran delivery for more than 40 annual audit clients and rebuilt the workflow behind them, cutting process cycle time by 83%.",
+      "I am now in the 2026-27 MBA batch at Great Lakes Institute of Management, Chennai, applying that same structure to strategy problems - market entry, channel economics and capital allocation - through live case competitions.",
       "Away from the desk I served as Company Sergeant Major with the NCC at Ramakrishna Mission Vivekananda College, responsible for over 100 cadets, and was selected for the NCC Youth Exchange Programme to Singapore. Five Services Selection Boards so far, three conference-outs. I play table tennis at state and district level and run long distance."
     ],
     tags: [
@@ -41,8 +41,8 @@ window.CONTENT = {
     ],
     facts: [
       { label: "Based in",   value: "Chennai, Tamil Nadu" },
-      { label: "Programme",  value: "MBA (PGPM), Great Lakes Chennai · Batch of 2026–27" },
-      { label: "Experience", value: "43 months — audit, AML monitoring, corporate tax" },
+      { label: "Programme",  value: "MBA (PGPM), Great Lakes Chennai · Batch of 2026-27" },
+      { label: "Experience", value: "43 months - audit, AML monitoring, corporate tax" },
       { label: "Open to",    value: "Consulting, strategy and finance roles" },
       { label: "Languages",  value: "English · Tamil · Hindi" }
     ]
@@ -75,30 +75,30 @@ window.CONTENT = {
   /* ── 03 · Experience ────────────────────────────────────────────────── */
   experience: [
     {
-      period:   "Oct 2024 — Mar 2026",
+      period:   "Oct 2024 - Mar 2026",
       role:     "Audit Assistant",
       org:      "M.R. Rajhshekar & Co",
       location: "Hosur, Tamilnadu",
       points: [
         "Executed tax and statutory audit engagements at 100% accuracy, keeping regulatory compliance clean across the portfolio.",
         "Ran standalone account management and delivery for more than 40 annual audit clients, holding on-time completion through peak season.",
-        "Reviewed accounting and operational workflows for systemic bottlenecks, then rebuilt the process — cutting cycle time by 83%."
+        "Reviewed accounting and operational workflows for systemic bottlenecks, then rebuilt the process - cutting cycle time by 83%."
       ]
     },
     {
-      period:   "Oct 2022 — Sep 2024",
+      period:   "Oct 2022 - Sep 2024",
       role:     "Customer Service & Operations Analyst",
       org:      "NatWest Digital Services India",
       location: "Chennai, Tamilnadu",
       points: [
         "Applied transaction monitoring frameworks to complex international flows, identifying and escalating high-risk anomalies across AML, global sanctions and fraud.",
-        "Identified a critical payment cut-off risk in transaction filtering and proposed an automated visual alert system, cutting daily violations by 70% across 2,000–3,000 daily cut-off transactions.",
-        "Led process improvements that strengthened system controls, saving 3–4 seconds per transaction and eight labour hours a day.",
+        "Identified a critical payment cut-off risk in transaction filtering and proposed an automated visual alert system, cutting daily violations by 70% across 2,000-3,000 daily cut-off transactions.",
+        "Led process improvements that strengthened system controls, saving 3-4 seconds per transaction and eight labour hours a day.",
         "Maintained a zero processing-error rate across the full two-year tenure."
       ]
     },
     {
-      period:   "Jul 2022 — Oct 2022",
+      period:   "Jul 2022 - Oct 2022",
       role:     "Tax Analyst",
       org:      "EY Global Delivery Services India",
       location: "Bangalore, Karnataka",
@@ -112,42 +112,42 @@ window.CONTENT = {
   /* ── 04 · Projects ──────────────────────────────────────────────────── */
   projects: [
     {
-      title:    "GlobalCraft Innovations — Go-to-Market Strategy",
+      title:    "GlobalCraft Innovations - Go-to-Market Strategy",
       category: "Strategy",
-      description: "A Renegotiate–Rebuild–Diversify roadmap for a premium stationery exporter trapped by a legacy US distributor. Hybrid channel architecture pairing distributor-led national retail with a rebuilt direct-to-retailer model: trade margin 70% → 60%, cash cycle 120 → 30 days, US dependency 60% → 52%, and +44% revenue on the same demand.",
+      description: "A Renegotiate-Rebuild-Diversify roadmap for a premium stationery exporter trapped by a legacy US distributor. Hybrid channel architecture pairing distributor-led national retail with a rebuilt direct-to-retailer model: trade margin 70% → 60%, cash cycle 120 → 30 days, US dependency 60% → 52%, and +44% revenue on the same demand.",
       stack:    ["Channel economics", "Negotiation strategy", "Scenario analysis", "Working capital"],
       links:    [{ label: "Deck", url: "assets/docs/globalcraft_gtm_strategy.pdf" }]
     },
     {
-      title:    "Nova Consumer — Winning the Next 100 Million",
+      title:    "Nova Consumer - Winning the Next 100 Million",
       category: "Strategy",
-      description: "Market-entry and growth strategy for Tier-2 and Tier-3 India in beauty and personal care, built on a primary consumer survey and on-ground retail research into channel preference, price sensitivity and local trust drivers. Market sizing, segmentation, unit economics and a five-year roadmap to ₹2,500–3,500 Cr revenue and 95–100M consumers. Cleared two rounds to the Pre-Finals of the Learnous Case Study Challenge, Season 7.",
+      description: "Market-entry and growth strategy for Tier-2 and Tier-3 India in beauty and personal care, built on a primary consumer survey and on-ground retail research into channel preference, price sensitivity and local trust drivers. Market sizing, segmentation, unit economics and a five-year roadmap to ₹2,500-3,500 Cr revenue and 95-100M consumers. Cleared two rounds to the Pre-Finals of the Learnous Case Study Challenge, Season 7.",
       stack:    ["Consumer research", "Market sizing", "Unit economics", "Go-to-market"],
       links:    [{ label: "Deck", url: "assets/docs/nova_consumer_next_100_million.pdf" }]
     },
     {
-      title:    "The Good Doll — Retail Expansion Strategy",
+      title:    "The Good Doll - Retail Expansion Strategy",
       category: "Strategy",
-      description: "A capital-efficient offline growth strategy built as a Test–Prove–Scale roadmap rather than a store-count plan. Cities prioritised on purchasing power, retail presence, cultural fit and logistics; channels chosen on customer fit and scalability across curated retail partnerships, experiential tourism, premium school channels and D2C–offline integration — inside a phased ₹1 Cr investment plan.",
+      description: "A capital-efficient offline growth strategy built as a Test-Prove-Scale roadmap rather than a store-count plan. Cities prioritised on purchasing power, retail presence, cultural fit and logistics; channels chosen on customer fit and scalability across curated retail partnerships, experiential tourism, premium school channels and D2C-offline integration - inside a phased ₹1 Cr investment plan.",
       stack:    ["Channel strategy", "City prioritisation", "Unit economics", "Retail"],
       links:    [{ label: "Deck", url: "assets/docs/the_good_doll_retail_expansion.pdf" }]
     },
     {
-      title:    "Tata Steel vs JSW Steel — Cash Flow Analysis",
+      title:    "Tata Steel vs JSW Steel - Cash Flow Analysis",
       category: "Finance",
-      description: "A three-year comparative study of cash generation quality across FY2024–FY2026, covering operating cash flow, investing and financing activity, free cash flow, capital expenditure and closing cash. Assessed FCF conversion, OCF-to-capex efficiency and reinvestment intensity to judge which company can fund its own growth.",
+      description: "A three-year comparative study of cash generation quality across FY2024-FY2026, covering operating cash flow, investing and financing activity, free cash flow, capital expenditure and closing cash. Assessed FCF conversion, OCF-to-capex efficiency and reinvestment intensity to judge which company can fund its own growth.",
       stack:    ["Cash flow analysis", "Ratio analysis", "Comparative benchmarking", "Excel"],
       links:    [{ label: "Model", url: "assets/docs/cfs_assignment_tata_jsw.xlsx" }]
     },
     {
-      title:    "FinEase — AI Financial Analysis Agent",
+      title:    "FinEase - AI Financial Analysis Agent",
       category: "AI & Product",
       description: "An AI tool, in development, that converts raw financial statements into structured analysis and generates industry-benchmarked insights and hypotheses.",
       stack:    ["AI agents", "Financial analysis", "Benchmarking"],
       links:    []
     },
     {
-      title:    "Climate Resilience & Adaptive Strategies — Natham Kariyacheri, Chengalpattu",
+      title:    "Climate Resilience & Adaptive Strategies - Natham Kariyacheri, Chengalpattu",
       category: "Sustainability",
       description: "Led a 10-member team on a field-based sustainability initiative, engaging farmers and SHGs to drive climate-resilient agricultural practices, strengthen market linkages, and create livelihood opportunities. Acted as the SPOC between villagers and team members, overcoming language and communication barriers to build trust and drive active community participation. Promoted modern, water-efficient farming practices and awareness of drought-resilient crops, connecting climate adaptation with sustainable livelihoods. Built direct market linkages by identifying vendors and reducing intermediary dependence, improving farmer value capture while enabling SHG-led employment in sorting, packaging, and coordination.",
       stack:    ["Leadership & Team Management", "Stakeholder Management", "Market Linkages & Value Chain", "Sustainability & ESG"],
@@ -179,7 +179,7 @@ window.CONTENT = {
   /* ── 05 · Education & certifications ────────────────────────────────── */
   education: [
     {
-      year:  "2026 — 2027",
+      year:  "2026 - 2027",
       title: "MBA (PGPM)",
       org:   "Great Lakes Institute of Management, Chennai",
       note:  "CGPA 3.43 · Member, Food Committee 2026"
@@ -191,7 +191,7 @@ window.CONTENT = {
       note:  ""
     },
     {
-      year:  "2019 — 2022",
+      year:  "2019 - 2022",
       title: "B.Com (Commerce)",
       org:   "Ramakrishna Mission Vivekananda College, Chennai",
       note:  "80.8% · Company Sergeant Major, NCC"
@@ -218,9 +218,9 @@ window.CONTENT = {
 
   /* ── 06 · Achievements ──────────────────────────────────────────────── */
   achievements: [
-    { figure: "1st",  title: "Mock SSB — Army",          note: "Placed first in the Services Selection Board mock interview conducted by DGV College, Chennai." },
+    { figure: "1st",  title: "Mock SSB - Army",          note: "Placed first in the Services Selection Board mock interview conducted by DGV College, Chennai." },
     { figure: "3/5",  title: "SSB Conference-Outs",      note: "Three conference-outs across five Services Selection Boards attended to date." },
-    { figure: "100+", title: "Cadets Commanded",         note: "Company Sergeant Major, NCC · Ramakrishna Mission Vivekananda College · 2021–22." },
+    { figure: "100+", title: "Cadets Commanded",         note: "Company Sergeant Major, NCC · Ramakrishna Mission Vivekananda College · 2021-22." },
     { figure: "YEP",  title: "Youth Exchange Programme", note: "Qualified for the NCC Youth Exchange Programme to Singapore, 2020." },
     { figure: "1st",   title: "Table Tennis",             note: "Won 1st in Intra and Inter company Table Tennis Tournament representing NatWest Group." },
     { figure: "State", title: "Table Tennis",             note: "Represented the district in state-level table tennis for 9 consecutive years and won various prizes in individual events." },
@@ -235,7 +235,7 @@ window.CONTENT = {
      2. Tell Antigravity "add images for <strand label>" and it will scan
         the folder and append the entries below automatically.              */
   offDuty: {
-    lede: "Five dimensions beyond the spreadsheet — defence, stage, sport, music, and a lens — that shaped how I lead, compete, and create.",
+    lede: "Five dimensions beyond the spreadsheet - defence, stage, sport, music, and a lens - that shaped how I lead, compete, and create.",
     strands: [
       {
         label: "Defence & NCC",
